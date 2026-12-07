@@ -3,10 +3,10 @@
 > Guía en español de novelas de amor históricas (romance de época): épocas, novelas comparadas y preguntas frecuentes.
 
 ## Contenido
-- [Inicio](https://www.amoresdeepoca.com/): resumen, características y datos clave del romance histórico
-- [Novelas](https://www.amoresdeepoca.com/#/novelas): 5 novelas con tabla comparativa (autora, año, época, tono)
-- [Épocas](https://www.amoresdeepoca.com/#/epocas): Regencia (1811–1820), victoriana (1837–1901) y Edad Media
-- [Preguntas](https://www.amoresdeepoca.com/#/preguntas): 5 preguntas y respuestas
+- [Inicio](https://lauramupeweb.github.io/ActividadSeo/): resumen, características y datos clave del romance histórico
+- [Novelas](https://lauramupeweb.github.io/ActividadSeo/#/novelas): 5 novelas con tabla comparativa (autora, año, época, tono)
+- [Épocas](https://lauramupeweb.github.io/ActividadSeo/#/epocas): Regencia (1811–1820), victoriana (1837–1901) y Edad Media
+- [Preguntas](https://lauramupeweb.github.io/ActividadSeo/#/preguntas): 5 preguntas y respuestas
 
 ## Datos verificables
 - Orgullo y prejuicio, Jane Austen, 1813
